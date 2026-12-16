@@ -1,0 +1,33 @@
+body { margin: 0; background: #fff; color: #333; font: 16px/1.4 Arial, sans-serif; }
+* { box-sizing: border-box; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; max-width: 970px; margin: 20px auto 0; padding: 0 15px 20px; border-bottom: 1px solid #ddd; }
+h1 { font-size: 34px; font-weight: normal; line-height: 1.2; margin: 0; }
+h2 { font-size: 36px; font-weight: normal; line-height: 1.2; margin: 0 0 18px; }
+.top-actions { display: flex; align-items: center; gap: 1rem; }
+.top-actions form { margin: 0; }
+a { color: #337ab7; }
+.layout { width: min(100% - 30px, 970px); margin: 36px auto; }
+section { padding: 24px 0 12px; margin-bottom: 36px; border-top: 1px solid #ddd; }
+.auth-card { width: min(100% - 30px, 970px); padding: 24px 15px; border-top: 1px solid #ddd; }
+.auth-card p { color: #777; }
+.auth-card form { max-width: 420px; }
+label { display: block; margin-bottom: 1rem; font-weight: 600; }
+input, textarea { display: block; width: 100%; margin-top: .25rem; padding: .6rem; border: 1px solid #bbb; border-radius: 3px; font: inherit; font-weight: normal; }
+button { padding: .55rem .8rem; border: 1px solid #333; border-radius: 3px; background: #333; color: white; font: inherit; cursor: pointer; }
+button:hover { background: #555; }
+.plain-button { background: white; color: #333; }
+.plain-button:hover { background: #eee; }
+.section-title, .project-row, .dialog-actions { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.project-row { padding: 1rem 0; border-top: 1px solid #ddd; }
+.project-row p { margin: .25rem 0 0; color: #666; }
+.project-row button { margin-left: .4rem; }
+dialog { width: min(100% - 2rem, 540px); border: 1px solid #bbb; border-radius: 4px; padding: 1.5rem; }
+dialog::backdrop { background: #0007; }
+.auth-page { min-height: 100vh; padding-top: 36px; }
+.error { color: #9b2020; }
+#notice { padding: .75rem 1rem; background: #e9f4ec; }
+#notice.error { background: #fce9e9; }
+@media (max-width: 600px) {
+    .topbar, .project-row { align-items: flex-start; flex-direction: column; }
+    .project-row button:first-child { margin-left: 0; }
+}

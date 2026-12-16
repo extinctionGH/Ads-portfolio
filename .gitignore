@@ -1,0 +1,9 @@
+.impeccable/
+.playwright-mcp/
+.netlify/
+.env*
+*.log
+*.bak
+node_modules/
+*.sql
+!database.sql

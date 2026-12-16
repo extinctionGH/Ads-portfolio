@@ -1,0 +1,11 @@
+{
+  "status": "success",
+  "data": {
+    "name": "Luis Miguel Alfaro",
+    "subtitle": "AI enjoyer",
+    "photo": "profileexample.webp",
+    "about_text": "I am a 3rd year BS Computer Science student at Western Mindanao State University, College of Computing Studies in Zamboanga City.\n\nI started as an intern at ITMonsters Production Co. and continued working with them on web projects. I like building websites, working on Shopify themes and trying out AI tools. I am still improving my JavaScript and software engineering skills.",
+    "skills_text": "HTML, CSS and JavaScript\nPHP, MySQL and REST APIs\nShopify Liquid and theme customization\nAI tools and Framer",
+    "contact_text": "GitHub: github.com/extinctionGH"
+  }
+}

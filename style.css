@@ -1,0 +1,28 @@
+body {
+    margin: 0 0 4rem;
+    color: #333;
+    font: 1rem/1.4 Arial, sans-serif;
+    overflow-wrap: anywhere;
+}
+.container { width: min(100% - 1.875rem, 60.625rem); margin-inline: auto; }
+header { margin-top: 1.25rem; text-align: center; }
+#photo { width: min(100%, 15rem); aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+header div { padding-top: 1.25rem; }
+h1, h2 { font-weight: normal; }
+h1 { margin: 0; font-size: 2.125rem; }
+#subtitle { margin: .3125rem 0 .625rem; font-size: 1.125rem; font-style: italic; color: #777; }
+nav a { color: black; }
+svg { width: 2.5rem; height: 2.5rem; }
+nav a:hover { opacity: .65; }
+hr { margin: 1.25rem 0; border: 0; height: 1px; background: linear-gradient(90deg, transparent, #444, transparent); }
+h2 { font-size: 2.25rem; margin: 2.5rem 0 1.25rem; }
+p { margin: 0; white-space: pre-line; }
+article { display: flex; gap: .625rem; margin-bottom: .625rem; padding-bottom: .625rem; border-bottom: 1px solid #eee; }
+article img { width: 5rem; height: 5rem; object-fit: cover; border: 1px solid #999; border-radius: .3125rem; }
+ul { padding-left: 1.5rem; }
+@media (min-width: 62rem) {
+    header:has(img:not([hidden])) { display: grid; grid-template-columns: 1fr 1fr; text-align: left; }
+    #photo { justify-self: end; }
+    header div { padding: 2.5rem 0 0 1.25rem; }
+    header:has(img:not([hidden])) #subtitle { max-width: 18.75rem; }
+}

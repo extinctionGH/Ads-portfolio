@@ -1,0 +1,37 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": 2,
+      "title": "ITMonsters Production Co. Portfolio Website",
+      "description": "A company website I worked on during my internship at ITMonsters Production Co. It showcases the team’s services and work.",
+      "project_url": "https://www.itmonsterszc.com/",
+      "thumbnail": "itmonsters-logo-square.jpg",
+      "sort_order": 0
+    },
+    {
+      "id": 3,
+      "title": "The Social Manila Lifestyle E-commerce Website Redesign",
+      "description": "An e-commerce website redesign I worked on for The Social Manila Lifestyle. I used Shopify Liquid and CSS to customize the store.",
+      "project_url": "https://thesocialmanila.com/",
+      "thumbnail": "tsml.svg",
+      "sort_order": 1
+    },
+    {
+      "id": 4,
+      "title": "Prime Pool Peninsula",
+      "description": "Our group project for ADS133. Customers can book appointments through the website and the team can track each project from the initial booking.",
+      "project_url": "",
+      "thumbnail": "guisao-pool-1.webp",
+      "sort_order": 2
+    },
+    {
+      "id": 5,
+      "title": "Employee Management API",
+      "description": "A PHP and MySQL activity where I used Postman to test adding, viewing and updating employee records.",
+      "project_url": "",
+      "thumbnail": "employee-management.png",
+      "sort_order": 3
+    }
+  ]
+}
