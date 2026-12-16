@@ -1,4 +1,4 @@
-const token = document.querySelector('meta[name="csrf-token"]').content;
+const token = document.querySelector('meta[name="csrf-token"]')?.content;
 const contentForm = document.querySelector('#content-form');
 const projectForm = document.querySelector('#project-form');
 const projectDialog = document.querySelector('#project-dialog');
@@ -7,6 +7,7 @@ const notice = document.querySelector('#notice');
 let projects = [];
 
 async function request(url, options = {}) {
+    if (window.portfolioAdminRequest) return window.portfolioAdminRequest(url, options);
     const response = await fetch(url, options);
     const result = await response.json();
     if (!response.ok || result.status !== 'success') {

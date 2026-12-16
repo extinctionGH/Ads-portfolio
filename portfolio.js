@@ -1,4 +1,5 @@
 async function getData(endpoint) {
+    if (window.portfolioSource) return window.portfolioSource(endpoint);
     const response = await fetch('api/' + endpoint + '_api.php');
     const result = await response.json();
     if (!response.ok) throw new Error(result.message);

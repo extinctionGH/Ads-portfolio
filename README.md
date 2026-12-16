@@ -1,10 +1,24 @@
 # Portfolio CMS
 
-## Netlify
+## Netlify and Supabase
 
-Import the private GitHub repository in Netlify and choose the main branch. Leave the build command blank. The included netlify.toml publishes only the dist folder. The PHP editor and MySQL database run locally in XAMPP.
+The hosted portfolio reads live content from Supabase. The hosted `/admin/` signs in with an email and password from Supabase Auth. The PHP editor and MySQL database run locally in XAMPP for the class demo.
 
-After editing the CMS, run `node export.mjs` with Node 18+ and XAMPP running. Review and commit the updated dist folder and push it to main. The export keeps only GitHub profile links in the contact section. Remove obsolete images from dist before publishing if you replace them.
+1. Create a Supabase project with its Data API enabled. Run `supabase/schema.sql` once in SQL Editor, then run `supabase/seed.sql` once to import the saved public bio and four projects.
+2. Create and confirm your editor user under **Authentication → Users**. Copy that user's UUID and authorize it in SQL Editor:
+
+   ```sql
+   insert into public.portfolio_editors (user_id) values ('YOUR-USER-UUID')
+   on conflict do nothing;
+   ```
+
+3. Import the private GitHub repository in Netlify and select `main`. Use the build settings from `netlify.toml` (`npm run build` and `.netlify-public`).
+4. Set `SUPABASE_URL` to the Supabase project URL and `SUPABASE_PUBLISHABLE_KEY` to its publishable key in the Netlify build environment. Redeploy after adding or changing them.
+5. Open the deployed `/admin/`, sign in with your Supabase editor account, and verify that a saved change appears on the public page. The PHP login is separate.
+
+Visitors can read the profile and projects. Only users listed in `portfolio_editors` can change them. The seed includes the GitHub contact. Contact text saved through the editor is public. Photo and thumbnail paths refer to files included in `dist`.
+
+For a local preview of the hosted build, run `npm ci` and `npm run build`, then serve `.netlify-public` over HTTP. Without Supabase settings the build serves the bundled public snapshot and disables hosted sign-in. To refresh that snapshot from XAMPP, run `node export.mjs` and review the generated `dist` files.
 
 A small PHP, MySQL, HTML, CSS, and vanilla JavaScript portfolio CMS. Its structure follows the ADS Postman activity: a PDO connection, classes for SQL, PHP JSON endpoints, and browser pages that call the API.
 

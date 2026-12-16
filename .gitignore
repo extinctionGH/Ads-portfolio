@@ -7,3 +7,5 @@
 node_modules/
 *.sql
 !database.sql
+!supabase/*.sql
+.netlify-public/

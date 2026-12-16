@@ -1,0 +1,14 @@
+{
+  "name": "ads-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node hosted/build.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
