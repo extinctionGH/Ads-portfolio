@@ -40,6 +40,8 @@ function showContent(data) {
             contact.append(link(line, url));
         } else if (/^\+?[\d ()-]{7,}$/.test(line)) {
             contact.append(link(line, 'tel:' + line.replace(/[ ()-]/g, '')));
+        } else if (/^[\w.!#$%&'*+/=?^\x60{|}~-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+$/i.test(line)) {
+            contact.append(link(line, 'mailto:' + line));
         } else {
             contact.append(line);
         }
