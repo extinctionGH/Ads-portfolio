@@ -49,19 +49,26 @@ function showContent(data) {
 
 function showProjects(projects) {
     const list = document.querySelector('#project-list');
+    if (!projects.length) list.textContent = 'No projects yet.';
     for (const project of projects) {
         const row = document.createElement('article');
         if (project.thumbnail) {
             const image = document.createElement('img');
             image.src = project.thumbnail;
             image.alt = '';
+            image.loading = 'lazy';
             row.append(image);
         }
-        const text = document.createElement('p');
-        const title = document.createElement('strong');
+        const text = document.createElement('div');
+        const title = document.createElement('h3');
+        title.className = 'project-title';
         title.append(project.project_url ? link(project.title, project.project_url) : project.title);
         text.append(title);
-        if (project.description) text.append(' — ' + project.description);
+        if (project.description) {
+            const description = document.createElement('p');
+            description.textContent = project.description;
+            text.append(description);
+        }
         row.append(text);
         list.append(row);
     }

@@ -11,6 +11,7 @@ if (url || key) {
 
 const output = '.netlify-public';
 await cp('dist', output, { recursive: true });
+await cp('style.css', output + '/style.css');
 await mkdir(output + '/admin', { recursive: true });
 for (const file of ['admin.js', 'admin.css']) {
     await cp('admin/' + file, output + '/admin/' + file);
